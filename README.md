@@ -8,9 +8,12 @@ ________________________________________________________________________________
 + It has pre-compiled versions of WRF-4.8.1 optimized for ARM64-NeoverseV3 with the following executables:  
     - WRF-4.8.1 ARW (/home/ubuntu/WRF-4.8)     
 + The AMI includes the recently released CMAQv6 to perform air quality modeling with CRACMM3 as the chemical mechanism
-  -  CMAQv6 (/home/ubuntu/CMAQ)     
+  -  CMAQv6 (/home/ubuntu/CMAQ/CCTM/scripts/BLD_CCTM_v6_gcc_cracmm3)     
 + The AMI includes CMAQv5.5 to perform air quality modeling with 4 different combinations of chemical mechanism and deposition module: 
-    - cb6r5_ae7_aq_m3dry, cb6r5_ae7_aq_stage, cracmm2_m3dry and cracmm2_stage     
+    - /home/ubuntu/CMAQv5/CCTM/scripts/BLD_CCTM_v55_gcc_cb6r5_ae7_aq_m3dry
+    - /home/ubuntu/CMAQv5/CCTM/scripts/BLD_CCTM_v55_gcc_cb6r5_ae7_aq_stage
+    - /home/ubuntu/CMAQv5/CCTM/scripts/BLD_CCTM_v55_gcc_cracmm2_m3dry
+    - /home/ubuntu/CMAQv5/CCTM/scripts/BLD_CCTM_v55_gcc_cracmm2_stage cb6r5_ae7_aq_m3dry, cb6r5_ae7_aq_stage, cracmm2_m3dry and cracmm2_stage     
     - Batch and files to run the CRACMM2 and cb6r5_ae7_aq benchmarks for the 12NE3 domain
 + The AMI includes a new compilation of WRFv4.8-CMAQv5.5 to perform coupled numerical weather predictions - air quality modeling with 2 different combinations: 
     - Subdirectory /home/ubuntu/WRF-CMAQ (chemical mechanism: cb6r5_ae7_aq; deposition module: m3_dry)     
