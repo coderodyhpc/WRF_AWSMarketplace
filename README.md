@@ -1,11 +1,11 @@
 # WRF_AWSMarketplace
 
 ___________________________________________________________________________________________________________________________________________
-**Odycloud HPC ARM64 Base AMI with added preprocessing apps and support**
+**Odycloud NWP & AQM with added preprocessing apps and support (Arm Neoverse V3)** 
   
 :white_medium_square: v7.0.0        
 + The O/S is Ubuntu 26.04
-+ It has pre-compiled versions of WRF-4.8.1 optimized for ARM64-NeoverseV3 with the following executables:  
++ The AMI includes the latest version of WRF optimized for ARM64-NeoverseV3 with the following executables:  
     - WRF-4.8.1 ARW (/home/ubuntu/WRF-4.8)     
 + The AMI includes the recently released CMAQv6 to perform air quality modeling with CRACMM3 as the chemical mechanism
   -  CMAQv6 (/home/ubuntu/CMAQ/CCTM/scripts/BLD_CCTM_v6_gcc_cracmm3)     
@@ -20,7 +20,8 @@ ________________________________________________________________________________
 + The AMI includes 3 scripts to accelerate the download of meteorological data at /home/ubuntu/DATA: GFS_download and NAM_download for interactive download of GFS and NAM files, respectively; download_GFS for downloading of GFS files via a batch call 
 + Preprocessing tools: WPS (/home/ubuntu/PREPRO/WPS)  
 + Postprocessing tools: ARWpost, WRF-python
+THE AMI AND SOFTWARE INCLUDED ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE AMI/SOFTWARE OR THE USE OR OTHER DEALINGS IN THE AMI/SOFTWARE.
 <p>Contact us (support@odycloud-hpc.com) if you have any questions. More specifically, send us an email if you are not sure how to use WRF-CMAQ or if you need any tailoring to the bash scripts driving this type of simulation.</p> 
 ___________________________________________________________________________________________________________________________________________
-**Odycloud NWP & AQM with added preprocessing apps and support**
+
   
