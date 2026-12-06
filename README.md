@@ -14,7 +14,6 @@ ________________________________________________________________________________
     - /home/ubuntu/CMAQv5/CCTM/scripts/BLD_CCTM_v55_gcc_cb6r5_ae7_aq_stage (chemical mechanism: cb6r5_ae7_aq, deposition scheme: stage)
     - /home/ubuntu/CMAQv5/CCTM/scripts/BLD_CCTM_v55_gcc_cracmm2_m3dry (chemical mechanism: cracmm2, deposition scheme: m3dry)
     - /home/ubuntu/CMAQv5/CCTM/scripts/BLD_CCTM_v55_gcc_cracmm2_stage (chemical mechanism: cracmm2, deposition scheme: stage)     
-    - Batch and files to run the CRACMM2 and cb6r5_ae7_aq benchmarks for the 12NE3 domain
 + The AMI includes a new compilation of WRFv4.8.1-CMAQv6 to perform coupled numerical weather predictions - air quality modeling: 
     - /home/ubuntu/WRF-CMAQ (chemical mechanism: cracmm3 with deposition scheme chose via script)     
 + The AMI includes 3 scripts to accelerate the download of meteorological data at /home/ubuntu/DATA: GFS_download and NAM_download for interactive download of GFS and NAM files, respectively; download_GFS for downloading of GFS files via a batch call 
