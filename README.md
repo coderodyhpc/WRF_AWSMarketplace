@@ -1,7 +1,7 @@
 # WRF_AWSMarketplace
 
 ___________________________________________________________________________________________________________________________________________
-**Odycloud NWP & AQM with added preprocessing apps and support (Arm Neoverse V3)** 
+**Odycloud NWP & AQM ARM64 AMI with added preprocessing apps and support (Arm Neoverse V3)** 
   
 :white_medium_square: v7.0.1        
 + The O/S is Ubuntu 26.04
@@ -22,7 +22,7 @@ ________________________________________________________________________________
 <p>THE AMI AND SOFTWARE INCLUDED ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE AMI/SOFTWARE OR THE USE OR OTHER DEALINGS IN THE AMI/SOFTWARE.</p>
 <p>Contact us (support@odycloud-hpc.com) if you have any questions. More specifically, send us an email if you are not sure how to use WRF-CMAQ or if you need any tailoring to the bash scripts driving this type of simulation.</p> 
 ___________________________________________________________________________________________________________________________________________
-___________________________________________________________________________________________________________________________________________
+
 **Odycloud NWP & AQM with added preprocessing apps and support (Arm Neoverse V3)** 
   
 :white_medium_square: v7.0.0        
