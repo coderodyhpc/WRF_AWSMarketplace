@@ -1,4 +1,4 @@
-**Odycloud NWP & AQM with added preprocessing apps and support (Arm Neoverse V3)** 
+**** 
   
 :white_medium_square: v1.0.0
 <p>This a community AMI available at the AWS us-east-1 region. It is intended as a pre-configured stack to run several HPC codes out of the box using EC2 instances powered by aarch64-NeoverseV3 cores. For support, further configuration or to run in another region, you will need to upgrade to the AMI available from the Marketplace (Odycloud NWP & AQM ARM64 AMI with added preprocessing apps and support).</p> 
